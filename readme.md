@@ -179,20 +179,20 @@ Jste v roli projektanta automatizačních systémů. Zákazník požaduje navrhn
 
 | Pozice | Typ modulu / komponenta                     | Přesné typové označení Teco           | Objednací číslo (Part No.) | Pokryté vstupy a výstupy (DI / DO / AI / PWM / relé) |
 | :----- | :------------------------------------------ | :------------------------------------ | :------------------------- | :--------------------------------------------------- |
-| **1**  | Spínaný napájecí zdroj 24 V DC na DIN lištu | `...` *(např. PS2-60/27)*             | `...`                      | Napájení centrály a senzorů 24 V DC                  |
-| **2**  | Centrální jednotka (CPU)                    | `...` *(např. CP-2007 nebo CP-2005)*  | `...`                      | `...`                                                |
-| **3**  | Rozšiřující modul 1 (sběrnice TCL2)         | `...` *(např. IB-1301)*               | `...`                      | `...`                                                |
-| **4**  | Rozšiřující modul 2 (sběrnice TCL2)         | `...` *(např. OS-1401)*               | `...`                      | `...`                                                |
-| **5**  | Případný další submodul / zakončení         | `...` *(např. zakončovací člen TCL2)* | `...`                      | `...`                                                |
+| **1**  | Spínaný napájecí zdroj 24 V DC na DIN lištu |Teco PS2-60/24|TXV 003 01| Napájení centrály a senzorů 24 V DC                  |
+| **2**  | Centrální jednotka (CPU)                    |Tecomat Foxtrot 2 - CP - 2007|TXN 120 07.11NDNN|14x univerzální vstup|
+| **3**  | Rozšiřující modul 1 (sběrnice TCL2)         |Tecomat IB-1301|TXV 133 01|23x DI 24 V DC                                                |
+| **4**  | Rozšiřující modul 2 (sběrnice TCL2)         |Tecomat OS-1401|TXV 144 01                      |12x tranzistorový výstup 24 V DC                                                |
+| **5**  | Případný další submodul / zakončení         |TCL2-TERM|Příslušenství TCL2                      |Základní terminace linky RS-485|
 
 2. **Vyhodnocení I/O bilance a projektové rezervy:**
    - Doplňte počty a vypočítejte výslednou rezervu pro budoucí rozšíření linky:
 
 | Typ signálu | Požadavek linky | Celková kapacita navržené sestavy Teco | Rezerva (počet volných svorek) | Výsledná rezerva v % |
 | :--- | :--- | :--- | :--- | :--- |
-| **Digitální vstupy (DI)** | 23 | `...` | `...` | `... %` |
-| **Analogové vstupy (AI: 4–20mA, PT)**| 7 | `...` | `...` | `... %` |
-| **Tranzistorové výstupy (DO tranzistor + PWM)** | 6 (4 PWM + 2 DO)| `...` | `...` | `... %` |
+| **Digitální vstupy (DI)** | 23 |26 (z CPU)|8| 25.8% |
+| **Analogové vstupy (AI: 4–20mA, PT)**| 7 | 12 | 5 | 41.7% |
+| **Tranzistorové výstupy (DO tranzistor + PWM)** | 6 (4 PWM + 2 DO)|  | `...` | `... %` |
 | **Reléové výstupy (DO relé 230 V)**| 3 | `...` | `...` | `... %` |
 
 3. **Proudová bilance a dimenzování napájecího zdroje 24 V DC:**
