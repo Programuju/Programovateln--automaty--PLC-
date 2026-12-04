@@ -192,8 +192,8 @@ Jste v roli projektanta automatizačních systémů. Zákazník požaduje navrhn
 | :--- | :--- | :--- | :--- | :--- |
 | **Digitální vstupy (DI)** | 23 |26 (z CPU)|8| 25.8% |
 | **Analogové vstupy (AI: 4–20mA, PT)**| 7 | 12 | 5 | 41.7% |
-| **Tranzistorové výstupy (DO tranzistor + PWM)** | 6 (4 PWM + 2 DO)|  | `...` | `... %` |
-| **Reléové výstupy (DO relé 230 V)**| 3 | `...` | `...` | `... %` |
+| **Tranzistorové výstupy (DO tranzistor + PWM)** | 6 (4 PWM + 2 DO)|12|6|50%|
+| **Reléové výstupy (DO relé 230 V)**| 3 |10|7|70%|
 
 3. **Proudová bilance a dimenzování napájecího zdroje 24 V DC:**
    - Vypočtěte proudovou spotřebu sestavy na hladině 24 V DC:
