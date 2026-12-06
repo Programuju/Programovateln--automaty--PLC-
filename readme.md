@@ -179,11 +179,11 @@ Jste v roli projektanta automatizačních systémů. Zákazník požaduje navrhn
 
 | Pozice | Typ modulu / komponenta                     | Přesné typové označení Teco           | Objednací číslo (Part No.) | Pokryté vstupy a výstupy (DI / DO / AI / PWM / relé) |
 | :----- | :------------------------------------------ | :------------------------------------ | :------------------------- | :--------------------------------------------------- |
-| **1**  | Spínaný napájecí zdroj 24 V DC na DIN lištu |Teco PS2-60/24|TXV 003 01| Napájení centrály a senzorů 24 V DC                  |
-| **2**  | Centrální jednotka (CPU)                    |Tecomat Foxtrot 2 - CP - 2007|TXN 120 07.11NDNN|14x univerzální vstup|
-| **3**  | Rozšiřující modul 1 (sběrnice TCL2)         |Tecomat IB-1301|TXV 133 01|23x DI 24 V DC                                                |
-| **4**  | Rozšiřující modul 2 (sběrnice TCL2)         |Tecomat OS-1401|TXV 144 01                      |12x tranzistorový výstup 24 V DC                                                |
-| **5**  | Případný další submodul / zakončení         |TCL2-TERM|Příslušenství TCL2                      |Základní terminace linky RS-485|
+| **1**  | Spínaný napájecí zdroj 24 V DC na DIN lištu |		|		|		|
+| **2**  | Centrální jednotka (CPU)                    |CP-2091.11NDNN|TXN 120 91.11NDNN|8x DI, 6X univerzální, 5x DO PWM, 6x RO|
+| **3**  | Rozšiřující modul 1 (sběrnice TCL2)         |IB-1301 |TXN 113 01|4x DI/HSC, 8x DI, TCL2 Slave|
+| **4**  | Rozšiřující modul 2 (sběrnice TCL2)         |IT-1604|TXN 116 04|8x AI,2x A0, 1x Vref, TCL2 Slave|
+| **5**  | Případný další submodul / zakončení         |SE-0140|TXN 101 40|1x TCL2 Master|
 
 2. **Vyhodnocení I/O bilance a projektové rezervy:**
    - Doplňte počty a vypočítejte výslednou rezervu pro budoucí rozšíření linky:
