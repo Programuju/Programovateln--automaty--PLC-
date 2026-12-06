@@ -228,7 +228,7 @@ Jste v roli projektanta automatizačních systémů. Zákazník požaduje navrhn
 Jaký je princip zapojení odporového snímače teploty (např. Pt1000) a proč je pro přesné měření na velké vzdálenosti vhodnější použít snímač Pt1000 než Pt100, pokud máme k dispozici pouze standardní 2vodičové vedení?
 
 *Vaše odpověď:*
-`...`
+Snímač Pt1000 má 10× větší jmenovitý odpor než Pt100 (1000 Ω vs. 100 Ω při 0 °C), takže odpor dlouhého vedení způsobí 10× menší chybu měření teploty.
 
 ---
 
