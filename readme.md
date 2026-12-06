@@ -179,21 +179,22 @@ Jste v roli projektanta automatizačních systémů. Zákazník požaduje navrhn
 
 | Pozice | Typ modulu / komponenta                     | Přesné typové označení Teco           | Objednací číslo (Part No.) | Pokryté vstupy a výstupy (DI / DO / AI / PWM / relé) |
 | :----- | :------------------------------------------ | :------------------------------------ | :------------------------- | :--------------------------------------------------- |
-| **1**  | Spínaný napájecí zdroj 24 V DC na DIN lištu |		|		|		|
-| **2**  | Centrální jednotka (CPU)                    |CP-2091.11NDNN|TXN 120 91.11NDNN|8x DI, 6X univerzální, 5x DO PWM, 6x RO|
-| **3**  | Rozšiřující modul 1 (sběrnice TCL2)         |IB-1301 |TXN 113 01|4x DI/HSC, 8x DI, TCL2 Slave|
-| **4**  | Rozšiřující modul 2 (sběrnice TCL2)         |IT-1604|TXN 116 04|8x AI,2x A0, 1x Vref, TCL2 Slave|
-| **5**  | Případný další submodul / zakončení         |SE-0140|TXN 101 40|1x TCL2 Master|
+| **1**  | Spínaný napájecí zdroj 24 V DC na DIN lištu |HDR-60-24|HDR-60-24|Zdroj|
+| **2**  | Centrální jednotka (CPU)                    |CP-2091.11NDNN|TXN 120 91.11NDNN|6x DI/AI (HSC), 2x DI/AI/AO, 1x DI (230 V AC), 3x DO (PWM), 2x DO/AO (PWM), 6x RO|
+| **3**  | Rozšiřující modul 1 (sběrnice TCL2)         |IB-1301 2x|TXN 113 01|4x DI/HSC, 8x DI, TCL2 Slave|
+| **4**  | Rozšiřující modul 2 (sběrnice TCL2)         |IT-1604|TXN 116 04|8x AI, 2x A0, 1x Vref, TCL2 Slave|
+| **5**  | Rozšiřující modul 3 (sběrnice TCL2)         |1× OS-1401|TXN 114 01|12x DO, TCL2 slave|
+| **6**  | Případný další submodul / zakončení         |SE-0140|TXN 101 40|1x TCL2 Master|
 
 2. **Vyhodnocení I/O bilance a projektové rezervy:**
    - Doplňte počty a vypočítejte výslednou rezervu pro budoucí rozšíření linky:
 
 | Typ signálu | Požadavek linky | Celková kapacita navržené sestavy Teco | Rezerva (počet volných svorek) | Výsledná rezerva v % |
 | :--- | :--- | :--- | :--- | :--- |
-| **Digitální vstupy (DI)** | 23 |26 (z CPU)|8| 25.8% |
-| **Analogové vstupy (AI: 4–20mA, PT)**| 7 | 12 | 5 | 41.7% |
-| **Tranzistorové výstupy (DO tranzistor + PWM)** | 6 (4 PWM + 2 DO)|12|6|50%|
-| **Reléové výstupy (DO relé 230 V)**| 3 |10|7|70%|
+| **Digitální vstupy (DI)** | 23 | 30 | 7 | 30.4% |
+| **Analogové vstupy (AI: 4–20mA, PT)**| 7 | 10 | 3 | 42.8% |
+| **Tranzistorové výstupy (DO tranzistor + PWM)** |6|17|11|183.3%|
+| **Reléové výstupy (DO relé 230 V)**| 3 |6|3|100%|
 
 3. **Proudová bilance a dimenzování napájecího zdroje 24 V DC:**
    - Vypočtěte proudovou spotřebu sestavy na hladině 24 V DC:
