@@ -255,10 +255,10 @@ Jste v roli servisního inženýra na lince řízené automatem **Tecomat Foxtro
 | Signalizační prvek na PLC | Stav (barva / svit)     | Provozní význam (co stav znamená pro servisního technika)   |
 | :------------------------ | :---------------------- | :---------------------------------------------------------- |
 | **RUN**                   | Zelená, trvale svítí    | Uživatelský program v PLC běží v normálním cyklickém režimu |
-| **HALT / STOP**           | Žlutá / oranžová, svítí | `...`                                                       |
-| **ERR / FAULT**           | Červená, bliká          | `...`                                                       |
-| **ERR / FAULT**           | Červená, trvale svítí   | `...`                                                       |
-| **ETH (Link/Act)**        | Zelená/žlutá, bliká     | `...`                                                       |
+| **HALT / STOP**           | Žlutá / oranžová, svítí | Uživatelský program je zastavený a všechny výstupy jsou bezpečnostně zablokované                                                       |
+| **ERR / FAULT**           | Červená, bliká          | Varovná chyba nebo chyba v komunikaci na sběrnici                                                       |
+| **ERR / FAULT**           | Červená, trvale svítí   | Kritická, fatální chyba kvůli které CPU přerušil veškerou činnost                                                       |
+| **ETH (Link/Act)**        | Zelená/žlutá, bliká     | Běžná síťová komunikace                                                       |
 
 2. **Troubleshooting v elektrickém zapojení pomocí digitálního multimetru:**
    - Upevněte na DIN lištu PLC a podle parametrů (viz technický list) vyberte vhodný zdroj napájení.
